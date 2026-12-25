@@ -3,7 +3,7 @@
 Summary:	MATLAB compatible high-level functions for HDF5 file I/O
 Name:		octave-hdf5oct
 Version:	1.1.0
-Release:	1
+Release:	2
 License:	LGPLv3+
 Group:		Sciences/Mathematics
 #Url:		https://packages.octave.org/hdf5oct/
